@@ -1,0 +1,10 @@
+{
+  "order": {
+    "order_number": "orderName",
+    "reference": "orderId",
+    "currency": "currency",
+    "declared_value": "totalPaid",
+    "items": "items[*].{sku: sku, description: productTitle, quantity: quantity, value: price}",
+    "shipping_method": "shipping.method"
+  }
+}

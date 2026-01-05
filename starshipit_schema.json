@@ -1,0 +1,34 @@
+{
+  "order": {
+    "order_number": "orderName",
+    "reference": "orderId",
+    "currency": "currency",
+    "declared_value": "totalPaid",
+    "destination": {
+      "name": "importer.companyName || 'Customer'",
+      "email": "consignee.email || ''",
+      "phone": "importer.phone || consignee.phone || ''",
+      "company": "importer.companyName || ''",
+      "street": "importer.addressLine1",
+      "suburb": "importer.addressLine2 || ''",
+      "city": "importer.city",
+      "state": "importer.province || importer.provinceCode || ''",
+      "post_code": "importer.postcode",
+      "country": "importer.countryCode",
+      "delivery_instructions": ""
+    },
+    "sender_details": {
+      "name": "exporter.name",
+      "email": "exporter.email || ''",
+      "phone": "exporter.phone || ''",
+      "company": "exporter.name",
+      "street": "",
+      "suburb": "",
+      "city": "",
+      "state": "",
+      "post_code": "",
+      "country": ""
+    },
+    "items": "itemList[*].{sku: sku, description: sku, quantity: quantity, value: productPrice + productVat + productDuties, weight: 0, country_of_origin: countryOfOrigin, hs_code: hsCode}"
+  }
+}

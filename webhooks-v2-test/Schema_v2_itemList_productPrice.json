@@ -1,0 +1,12 @@
+{
+  "order_id": "orderId",
+  "order_number": "orderName",
+  "platform": "storeId",
+  "declared_total": "totalPaid",
+  "currency": "currency",
+  "shipping": {
+    "carrier": "shipping.carrier",
+    "method": "shipping.method"
+  },
+  "items": "itemList[*].{item_id: id, sku: sku, description: productTitle, quantity: quantity, value: productPrice}"
+}

@@ -1,0 +1,75 @@
+{
+  "orderId": "458529483",
+  "orderName": "#1001",
+  "storeId": "asjmdiojd",
+  "totalPaid": 285.5,
+  "totalVatPaid": 23.75,
+  "totalDutiesPaid": 19.5,
+  "currency": "GBP",
+  "mode": "B2C",
+  "exporter": {
+    "vatId": "GB123456789",
+    "taxId": null,
+    "name": "Acme Corp",
+    "email": "merchant@acme.com",
+    "phone": "+44 20 1234 5678",
+    "merchantSignature": null
+  },
+  "importer": {
+    "companyName": null,
+    "ein": null,
+    "phone": "+44 20 9876 5432",
+    "addressLine1": "123 Main Street",
+    "addressLine2": "Apt 4B",
+    "province": null,
+    "provinceCode": null,
+    "city": "London",
+    "postcode": "SW1A 1AA",
+    "countryCode": "GB"
+  },
+  "consignee": {
+    "email": "customer@example.com",
+    "phone": "+44 20 9876 5432"
+  },
+  "shippingCost": 10.0,
+  "shipping": {
+    "carrier": "StarShipIT",
+    "method": "Express"
+  },
+  "items": [
+    {
+      "id": "item_123",
+      "sku": "JEANSTEST",
+      "variantId": "123456789",
+      "productTitle": "Jeenstest",
+      "variantTitle": "Blue / Medium",
+      "quantity": 2,
+      "price": 95.0,
+      "productPrice": 80.0,
+      "productVat": 8.0,
+      "productDuties": 7.0,
+      "linePrice": 190.0,
+      "lineVat": 16.0,
+      "lineDuties": 14.0,
+      "countryOfOrigin": "CN",
+      "hsCode": "6204495060"
+    },
+    {
+      "id": "item_456",
+      "sku": "SHIRT001",
+      "variantId": "987654321",
+      "productTitle": "Premium Shirt",
+      "variantTitle": "White / Large",
+      "quantity": 1,
+      "price": 75.5,
+      "productPrice": 65.0,
+      "productVat": 6.5,
+      "productDuties": 4.0,
+      "linePrice": 75.5,
+      "lineVat": 6.5,
+      "lineDuties": 4.0,
+      "countryOfOrigin": "US",
+      "hsCode": "6204495070"
+    }
+  ]
+}

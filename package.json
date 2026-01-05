@@ -1,0 +1,23 @@
+{
+  "name": "swap-webhooks-v2-testing",
+  "version": "1.0.0",
+  "description": "Testing utilities and documentation for Swap Webhooks V2",
+  "main": "test_webhook_v2.js",
+  "scripts": {
+    "test": "node test_webhook_v2.js",
+    "test:api": "SWAP_API_KEY=$SWAP_API_KEY node test_webhook_v2.js"
+  },
+  "keywords": [
+    "webhooks",
+    "swap",
+    "testing",
+    "e-commerce",
+    "logistics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {}
+}
